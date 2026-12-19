@@ -20,10 +20,14 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "0.3.5",
-      "file_name": "downloads/canopus_corona-0.3.5-xiaomi-band-10-pro.canopus",
-      "versionCode": 8,
+      "version": "0.3.10",
+      "file_name": "downloads/corona-0.3.10-band10pro.canopus",
+      "versionCode": 13,
       "updatelogs": [
+        {
+          "version": "0.3.10",
+          "content": "适配 Canopus 多语言 i18n（简中/繁中/英文/日文）"
+        },
         {
           "version": "0.3.5",
           "content": "删除启用中的资源包时支持自动停用重载后删除，无需手动停用\n调整排序、混搭或安装资源包后，主页状态卡新增「等待重载」黄色提示\n优化资源列表分隔提示，停用中的资源包自动变暗区分\n修复部分 Supervisor 环境下内置图标加载失败及首次传输前目录未创建的问题"
@@ -57,10 +61,14 @@
       }
     },
     "xmb11": {
-      "version": "0.3.5",
-      "file_name": "downloads/canopus_corona-0.3.5-xiaomi-band-11.canopus",
-      "versionCode": 8,
+      "version": "0.3.10",
+      "file_name": "downloads/corona-0.3.10-band11.canopus",
+      "versionCode": 13,
       "updatelogs": [
+        {
+          "version": "0.3.10",
+          "content": "适配 Canopus 多语言 i18n（简中/繁中/英文/日文）"
+        },
         {
           "version": "0.3.5",
           "content": "删除启用中的资源包时支持自动停用重载后删除，无需手动停用\n调整排序、混搭或安装资源包后，主页状态卡新增「等待重载」黄色提示\n优化资源列表分隔提示，停用中的资源包自动变暗区分\n修复部分 Supervisor 环境下内置图标加载失败及首次传输前目录未创建的问题"
@@ -95,10 +103,14 @@
       }
     },
     "xmb11nfc": {
-      "version": "0.3.5",
-      "file_name": "downloads/canopus_corona-0.3.5-xiaomi-band-11.canopus",
-      "versionCode": 8,
+      "version": "0.3.10",
+      "file_name": "downloads/corona-0.3.10-band11.canopus",
+      "versionCode": 13,
       "updatelogs": [
+        {
+          "version": "0.3.10",
+          "content": "适配 Canopus 多语言 i18n（简中/繁中/英文/日文）"
+        },
         {
           "version": "0.3.5",
           "content": "删除启用中的资源包时支持自动停用重载后删除，无需手动停用\n调整排序、混搭或安装资源包后，主页状态卡新增「等待重载」黄色提示\n优化资源列表分隔提示，停用中的资源包自动变暗区分\n修复部分 Supervisor 环境下内置图标加载失败及首次传输前目录未创建的问题"
