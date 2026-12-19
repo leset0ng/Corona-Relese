@@ -132,10 +132,33 @@
         ]
       }
     },
+    "xmb9p": {
+      "version": "0.3.10",
+      "file_name": "downloads/corona-0.3.10-band9pro.canopus",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "0.3.10",
+          "content": "新增小米手环 9 Pro（3.1.190）支持（静态测试包，真机待验证）\n适配 Canopus 多语言 i18n（简中/繁中/英文/日文）"
+        }
+      ],
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      }
+    },
     "xmb10": {
-      "version": "0.3.7",
-      "file_name": "downloads/corona-0.3.7-band10.canopus",
-      "versionCode": 11,
+      "version": "0.3.10",
+      "file_name": "downloads/corona-0.3.10-band10.canopus",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "0.3.10",
+          "content": "适配 Canopus 多语言 i18n（简中/繁中/英文/日文）\n修复背景模糊采样时机与 LVGL 重绘调用"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
@@ -145,9 +168,15 @@
       }
     },
     "xmb10nfc": {
-      "version": "0.3.7",
-      "file_name": "downloads/corona-0.3.7-band10.canopus",
-      "versionCode": 11,
+      "version": "0.3.10",
+      "file_name": "downloads/corona-0.3.10-band10.canopus",
+      "versionCode": 13,
+      "updatelogs": [
+        {
+          "version": "0.3.10",
+          "content": "适配 Canopus 多语言 i18n（简中/繁中/英文/日文）\n修复背景模糊采样时机与 LVGL 重绘调用"
+        }
+      ],
       "canopus": {
         "abi": 2,
         "targets": [
